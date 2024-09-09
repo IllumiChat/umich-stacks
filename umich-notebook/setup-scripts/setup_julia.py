@@ -6,6 +6,8 @@
 # - Run as the root user
 # - The JULIA_PKGDIR environment variable is set
 
+import utils.transport
+import utils.session
 import logging
 import os
 import platform
